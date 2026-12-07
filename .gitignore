@@ -1,0 +1,21 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Large datasets
+data/raw/*.parquet
+data/processed/*.parquet
+
+# Credentials and secrets
+.env
+*.pem
+*.key
+
+# Backup archives
+*.tar.gz
+*.zip
+
+# Temporary files
+.DS_Store
+~$*.docx
