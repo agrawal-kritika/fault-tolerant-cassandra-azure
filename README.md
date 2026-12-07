@@ -9,6 +9,7 @@
 This project focuses on building and managing a fault-tolerant distributed database using **Apache Cassandra 5.0.9** deployed on **Microsoft Azure**.
 
 We use publicly available NYC Yellow Taxi Trip Records from the New York City Taxi and Limousine Commission (TLC) for January 2025 to demonstrate distributed data storage, replication, fault tolerance, database security, automated backups, and recovery.
+Link: https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
 
 The project implements a three-node Cassandra cluster designed to maintain database availability even when an individual node becomes unavailable.
 
