@@ -50,11 +50,9 @@ IS497_Final_Project/
 │       └── yellow_tripdata_2025-01_cleaned.parquet
 │
 ├── scripts/
-│   ├── clean_taxi_data.py
-│   ├── inspect_taxi_data.py
-│   └── inspect_zone_lookup.py
-│
-└── IS497_Final_Project.docx
+    ├── clean_taxi_data.py
+    ├── inspect_taxi_data.py
+    └── inspect_zone_lookup.py
 ```
 
 ## Dataset
