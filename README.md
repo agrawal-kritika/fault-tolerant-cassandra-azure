@@ -19,7 +19,7 @@ The project implements a three-node Cassandra cluster designed to maintain datab
 - Implement data partitioning and replication.
 - Demonstrate fault tolerance during node failure.
 - Configure database authentication, authorization, and TLS encryption.
-- Automate nightly database backups.
+- Automate morning database backups.
 - Verify backup restoration in an independent Docker environment.
 - Evaluate query performance and estimated production costs.
 
@@ -116,7 +116,7 @@ Database roles include administrative, read-write, and read-only users. The defa
 
 ## Backup and Recovery
 
-Automated nightly backups were configured using Linux cron jobs.
+Automated morning backups were configured using Linux cron jobs.
 
 **Backup Process:**
 1. Create Cassandra snapshots using `nodetool snapshot`.
@@ -127,7 +127,7 @@ Automated nightly backups were configured using Linux cron jobs.
 
 **Backup Verification:**
 
-A nightly backup was restored outside Azure using Docker and Cassandra's `nodetool import`.
+A scheduled morning backup was restored outside Azure using Docker and Cassandra's `nodetool import`.
 
 Five verification checks were performed:
 
@@ -204,15 +204,6 @@ The project successfully demonstrates:
 - Successful restoration outside Azure with five matching verification checks.
 - Continued read and write operations during a node failure.
 - Query performance measurements and production cost estimates.
-
-## Team Members
-
-- **Kritika Agrawal**
-- **Malia Jennings**
-
-**Course:** IS 497 – Database Administration
-
-**Project:** Fault-Tolerant Cassandra on Azure
 
 ---
 
