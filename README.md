@@ -176,15 +176,6 @@ Estimated production costs:
 
 The test environment cost approximately $31 at the time of the presentation.
 
-## Team Members
-
-- Kritika Agrawal
-- Malia Jennings
-
-**Course:** IS 497 – Database Administration
-
-**Project:** Fault-Tolerant Cassandra on Azure
-
 ---
 
 *Developed for academic purposes as part of the IS 497 Database Administration final project.*
